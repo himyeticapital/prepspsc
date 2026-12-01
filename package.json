@@ -55,7 +55,7 @@
     "exceljs": "^4.4.0",
     "firebase": "^12.9.0",
     "framer-motion": "^12.26.2",
-    "jszip": "^3.10.1",
+    "jszip": "^3.10.2",
     "lucide-react": "^0.562.0",
     "markmap-lib": "^0.18.12",
     "markmap-view": "^0.18.12",
