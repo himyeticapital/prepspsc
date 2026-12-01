@@ -56,7 +56,7 @@
     "firebase": "^12.9.0",
     "framer-motion": "^12.26.2",
     "jszip": "^3.10.1",
-    "lucide-react": "^0.562.0",
+    "lucide-react": "^1.82.0",
     "markmap-lib": "^0.18.12",
     "markmap-view": "^0.18.12",
     "next": "^16.1.3",
